@@ -459,6 +459,14 @@
   "@startMinimized": {
     "description": "Setting switch to start the desktop app hidden in the system tray."
   },
+  "hideDockIcon": "Hide Dock icon",
+  "@hideDockIcon": {
+    "description": "macOS setting switch to keep the app out of the Dock, leaving only its menu bar icon."
+  },
+  "hideDockIconTip": "Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.",
+  "@hideDockIconTip": {
+    "description": "Help text for the macOS hide Dock icon setting."
+  },
   "bgRunNeedsNotification": "Running in the background needs an ongoing notification, and this app has no notification permission. Tap to allow notifications.",
   "@bgRunNeedsNotification": {
     "description": "User-facing label or message for bg run needs notification."

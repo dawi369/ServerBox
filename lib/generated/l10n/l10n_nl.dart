@@ -383,6 +383,13 @@ class AppLocalizationsNl extends AppLocalizations {
   String get startMinimized => 'Geminimaliseerd in het systeemvak starten';
 
   @override
+  String get hideDockIcon => 'Hide Dock icon';
+
+  @override
+  String get hideDockIconTip =>
+      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
+
+  @override
   String get bgRunNeedsNotification =>
       'Op de achtergrond draaien vereist een permanente melding, en deze app heeft geen meldingsrechten. Tik om ze toe te staan.';
 

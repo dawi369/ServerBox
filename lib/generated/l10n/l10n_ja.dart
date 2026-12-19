@@ -368,6 +368,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get startMinimized => 'トレイに最小化して起動';
 
   @override
+  String get hideDockIcon => 'Hide Dock icon';
+
+  @override
+  String get hideDockIconTip =>
+      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
+
+  @override
   String get bgRunNeedsNotification =>
       'バックグラウンド実行には常駐通知が必要ですが、このアプリには通知の許可がありません。タップして通知を許可してください。';
 

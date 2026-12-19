@@ -381,6 +381,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get startMinimized => 'شروع به صورت کوچک‌شده در سینی سیستم';
 
   @override
+  String get hideDockIcon => 'Hide Dock icon';
+
+  @override
+  String get hideDockIconTip =>
+      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
+
+  @override
   String get bgRunNeedsNotification =>
       'اجرا در پس‌زمینه نیازمند یک اعلان مداوم است و این برنامه مجوز اعلان ندارد. برای مجاز کردن اعلان‌ها ضربه بزنید.';
 

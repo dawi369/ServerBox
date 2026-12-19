@@ -361,6 +361,13 @@ class AppLocalizationsZh extends AppLocalizations {
   String get startMinimized => '启动时最小化到托盘';
 
   @override
+  String get hideDockIcon => 'Hide Dock icon';
+
+  @override
+  String get hideDockIconTip =>
+      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
+
+  @override
   String get bgRunNeedsNotification => '后台运行需要显示常驻通知，但 App 尚未获得通知权限。点击授权。';
 
   @override

@@ -66,6 +66,7 @@ class TrayService with WidgetsBindingObserver {
   ValueListenable<String>? _localeListenable;
   ValueListenable<int>? _themeModeListenable;
   ValueListenable<bool>? _keepRunningListenable;
+  ValueListenable<bool>? _hideDockIconListenable;
   Window? _window;
   ListenerId? _windowListenerId;
   var _quitting = false;
@@ -84,6 +85,7 @@ class TrayService with WidgetsBindingObserver {
     if (!isDesktop) return;
     _channel.setMethodCallHandler(_onNative);
     _syncKeepRunning();
+    _syncHideDockIcon();
     _ensureWindow();
     WidgetsBinding.instance.addObserver(this);
     _localeListenable = Stores.setting.locale.listenable()
@@ -92,6 +94,8 @@ class TrayService with WidgetsBindingObserver {
       ..addListener(_onThemeChanged);
     _keepRunningListenable = Stores.setting.trayKeepRunning.listenable()
       ..addListener(_syncKeepRunning);
+    _hideDockIconListenable = Stores.setting.hideDockIcon.listenable()
+      ..addListener(_syncHideDockIcon);
     RNodes.app.addListener(_onThemeChanged);
     ThemePackages.preview.addListener(_onThemeChanged);
 
@@ -110,6 +114,7 @@ class TrayService with WidgetsBindingObserver {
     _localeListenable?.removeListener(_onLocaleChanged);
     _themeModeListenable?.removeListener(_onThemeChanged);
     _keepRunningListenable?.removeListener(_syncKeepRunning);
+    _hideDockIconListenable?.removeListener(_syncHideDockIcon);
     RNodes.app.removeListener(_onThemeChanged);
     ThemePackages.preview.removeListener(_onThemeChanged);
     for (final sub in _watched.values) {
@@ -161,6 +166,11 @@ class TrayService with WidgetsBindingObserver {
   void _syncKeepRunning() {
     if (!isMacOS) return;
     unawaited(_invoke('setKeepRunning', Stores.setting.trayKeepRunning.fetch()));
+  }
+
+  void _syncHideDockIcon() {
+    if (!isMacOS) return;
+    unawaited(_invoke('setHideDockIcon', Stores.setting.hideDockIcon.fetch()));
   }
 
   void _resubscribe(ServersState state) {

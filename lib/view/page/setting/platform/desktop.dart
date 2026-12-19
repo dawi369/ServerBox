@@ -175,6 +175,16 @@ List<SettingsGroup> buildDesktopSettingsGroups(
         ),
         keywords: '${l10n.tray} ${l10n.trayKeepRunningTip} tray menu bar',
       ),
+      if (isMacOS)
+        SettingsRow(
+          l10n.hideDockIcon,
+          () => ListTile(
+            leading: const Icon(Icons.visibility_off_outlined),
+            title: TipText(l10n.hideDockIcon, l10n.hideDockIconTip),
+            trailing: StoreSwitch(prop: setting.hideDockIcon),
+          ),
+          keywords: '${l10n.tray} ${l10n.hideDockIconTip} dock menu bar',
+        ),
     ]),
     SettingsGroup(libL10n.view, [
       SettingsRow(

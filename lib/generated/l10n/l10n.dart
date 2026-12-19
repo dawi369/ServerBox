@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:intl/intl.dart' as intl;
 
 import 'l10n_az.dart';
@@ -92,8 +92,7 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
@@ -101,9 +100,7 @@ abstract class AppLocalizations {
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
         delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
       ];
 
   /// A list of this localizations delegate's supported locales.
@@ -792,6 +789,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Start minimized to tray'**
   String get startMinimized;
+
+  /// macOS setting switch to keep the app out of the Dock, leaving only its menu bar icon.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide Dock icon'**
+  String get hideDockIcon;
+
+  /// Help text for the macOS hide Dock icon setting.
+  ///
+  /// In en, this message translates to:
+  /// **'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.'**
+  String get hideDockIconTip;
 
   /// User-facing label or message for bg run needs notification.
   ///

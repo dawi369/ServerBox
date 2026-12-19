@@ -551,9 +551,10 @@ void main() {
   });
 
   group('DesktopStartup settings & native client', () {
-    test('launchAtLogin and startMinimized are device-local keys', () {
+    test('desktop startup settings are device-local keys', () {
       expect(SettingStore.deviceLocalKeys, contains('launchAtLogin'));
       expect(SettingStore.deviceLocalKeys, contains('startMinimized'));
+      expect(SettingStore.deviceLocalKeys, contains('hideDockIcon'));
     });
 
     test('getLaunchAtLogin and setLaunchAtLogin delegate and dispose client', () async {

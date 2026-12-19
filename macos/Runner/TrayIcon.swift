@@ -62,10 +62,26 @@ final class TrayIcon: NSObject, NSMenuDelegate {
                     self.keepRunning = value
                 }
                 result(nil)
+            case "setHideDockIcon":
+                if let value = call.arguments as? Bool {
+                    self.setHideDockIcon(value)
+                }
+                result(nil)
             default:
                 result(FlutterMethodNotImplemented)
             }
         }
+    }
+
+    /// An accessory app has no Dock icon, app switcher entry or main menu.
+    private func setHideDockIcon(_ hide: Bool) {
+        let policy: NSApplication.ActivationPolicy = hide ? .accessory : .regular
+        guard NSApp.activationPolicy() != policy else { return }
+        let wasActive = NSApp.isActive
+        NSApp.setActivationPolicy(policy)
+        // Changing the policy can deactivate the app, which would drop the
+        // settings window behind others as the switch is flipped.
+        if wasActive { NSApp.activate(ignoringOtherApps: true) }
     }
 
     private func ensureItem() {
