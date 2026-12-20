@@ -2441,5 +2441,7 @@
   "traceFailProxyDenial": "Отказ прокси",
   "traceFailUserDecision": "Отменено",
   "traceFailConfig": "Ошибка конф.",
-  "traceNodeLocal": "Локальный"
+  "traceNodeLocal": "Локальный",
+  "hideDockIcon": "Скрыть значок в Dock",
+  "hideDockIconTip": "Также убирает приложение из переключателя ⌘Tab и скрывает его меню в верхней части экрана. Открывайте его через значок в строке меню."
 }

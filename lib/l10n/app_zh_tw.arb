@@ -2441,5 +2441,7 @@
   "traceFailProxyDenial": "代理拒絕",
   "traceFailUserDecision": "已取消",
   "traceFailConfig": "設定錯誤",
-  "traceNodeLocal": "本機"
+  "traceNodeLocal": "本機",
+  "hideDockIcon": "隱藏 Dock 圖示",
+  "hideDockIconTip": "同時會從 ⌘Tab 切換器中移除應用程式並隱藏螢幕頂端的選單列。請透過選單列圖示開啟。"
 }

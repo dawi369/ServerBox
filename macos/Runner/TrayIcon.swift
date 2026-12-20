@@ -75,13 +75,25 @@ final class TrayIcon: NSObject, NSMenuDelegate {
 
     /// An accessory app has no Dock icon, app switcher entry or main menu.
     private func setHideDockIcon(_ hide: Bool) {
+        // Create the menu bar item before dropping the Dock icon so the app is
+        // never briefly unreachable on startup (e.g. during the initial sync debounce).
+        if hide { ensureItem() }
         let policy: NSApplication.ActivationPolicy = hide ? .accessory : .regular
         guard NSApp.activationPolicy() != policy else { return }
         let wasActive = NSApp.isActive
+        weak var keyWindow = NSApp.keyWindow
         NSApp.setActivationPolicy(policy)
         // Changing the policy can deactivate the app, which would drop the
-        // settings window behind others as the switch is flipped.
-        if wasActive { NSApp.activate(ignoringOtherApps: true) }
+        // settings window behind others as the switch is flipped. Re-activate
+        // on the next runloop turn after AppKit finishes applying the policy.
+        if wasActive {
+            DispatchQueue.main.async {
+                NSApp.activate(ignoringOtherApps: true)
+                if let window = keyWindow, window.isVisible {
+                    window.makeKeyAndOrderFront(nil)
+                }
+            }
+        }
     }
 
     private func ensureItem() {

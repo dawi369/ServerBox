@@ -383,11 +383,11 @@ class AppLocalizationsUk extends AppLocalizations {
   String get startMinimized => 'Запускати згорнутим у трей';
 
   @override
-  String get hideDockIcon => 'Hide Dock icon';
+  String get hideDockIcon => 'Приховати значок у Dock';
 
   @override
   String get hideDockIconTip =>
-      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
+      'Також прибирає застосунок із перемикача ⌘Tab і ховає його меню у верхній частині екрана. Відкривайте його через значок у рядку меню.';
 
   @override
   String get bgRunNeedsNotification =>

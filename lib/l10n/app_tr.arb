@@ -2441,5 +2441,7 @@
   "traceFailProxyDenial": "Proxy reddetti",
   "traceFailUserDecision": "İptal edildi",
   "traceFailConfig": "Yapılandırma hatası",
-  "traceNodeLocal": "Yerel"
+  "traceNodeLocal": "Yerel",
+  "hideDockIcon": "Dock simgesini gizle",
+  "hideDockIconTip": "Uygulamayı ⌘Tab değiştiricisinden de kaldırır ve ekranın üstündeki menülerini gizler. Menü çubuğu simgesinden açabilirsiniz."
 }

@@ -2452,5 +2452,7 @@
   "traceFailProxyDenial": "پراکسی رد شد",
   "traceFailUserDecision": "لغو شد",
   "traceFailConfig": "خطای پیکربندی",
-  "traceNodeLocal": "محلی"
+  "traceNodeLocal": "محلی",
+  "hideDockIcon": "پنهان کردن آیکون Dock",
+  "hideDockIconTip": "همچنین برنامه را از سوئیچر ⌘Tab حذف می‌کند و منوهای بالای صفحه را پنهان می‌سازد. آن را از آیکون نوار منو باز کنید."
 }

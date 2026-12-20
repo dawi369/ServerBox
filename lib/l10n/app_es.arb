@@ -2441,5 +2441,7 @@
   "traceFailProxyDenial": "Proxy denegado",
   "traceFailUserDecision": "Cancelado",
   "traceFailConfig": "Error de config.",
-  "traceNodeLocal": "Local"
+  "traceNodeLocal": "Local",
+  "hideDockIcon": "Ocultar icono del Dock",
+  "hideDockIconTip": "También quita la app del selector ⌘Tab y oculta sus menús en la parte superior de la pantalla. Ábrela desde el icono de la barra de menús."
 }

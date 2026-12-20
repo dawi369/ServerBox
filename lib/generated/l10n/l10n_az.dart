@@ -383,11 +383,11 @@ class AppLocalizationsAz extends AppLocalizations {
   String get startMinimized => 'Sistem panelinə kiçildilmiş başlat';
 
   @override
-  String get hideDockIcon => 'Hide Dock icon';
+  String get hideDockIcon => 'Dock ikonunu gizlət';
 
   @override
   String get hideDockIconTip =>
-      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
+      'Həmçinin tətbiqi ⌘Tab keçidindən çıxarır və ekranın yuxarısındakı menyularını gizlədir. Menyu paneli ikonundan açın.';
 
   @override
   String get bgRunNeedsNotification =>

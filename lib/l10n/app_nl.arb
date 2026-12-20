@@ -2441,5 +2441,7 @@
   "traceFailProxyDenial": "Proxy geweigerd",
   "traceFailUserDecision": "Geannuleerd",
   "traceFailConfig": "Configuratiefout",
-  "traceNodeLocal": "Lokaal"
+  "traceNodeLocal": "Lokaal",
+  "hideDockIcon": "Dock-icoon verbergen",
+  "hideDockIconTip": "Verwijdert de app ook uit de ⌘Tab-wisselaar en verbergt de menu's bovenaan het scherm. Open de app via het menubalkicoon."
 }

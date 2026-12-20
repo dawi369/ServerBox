@@ -2441,5 +2441,7 @@
   "traceFailProxyDenial": "Proxy ditolak",
   "traceFailUserDecision": "Dibatalkan",
   "traceFailConfig": "Kesalahan konfig.",
-  "traceNodeLocal": "Lokal"
+  "traceNodeLocal": "Lokal",
+  "hideDockIcon": "Sembunyikan ikon Dock",
+  "hideDockIconTip": "Juga menghapus aplikasi dari pengalih ⌘Tab dan menyembunyikan menunya di bagian atas layar. Buka melalui ikon bilah menu."
 }

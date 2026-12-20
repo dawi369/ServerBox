@@ -386,11 +386,11 @@ class AppLocalizationsFr extends AppLocalizations {
   String get startMinimized => 'Démarrer réduit dans la zone de notification';
 
   @override
-  String get hideDockIcon => 'Hide Dock icon';
+  String get hideDockIcon => 'Masquer l\'icône du Dock';
 
   @override
   String get hideDockIconTip =>
-      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
+      'Retire également l\'app du sélecteur ⌘Tab et masque ses menus en haut de l\'écran. Ouvrez-la depuis l\'icône de la barre des menus.';
 
   @override
   String get bgRunNeedsNotification =>

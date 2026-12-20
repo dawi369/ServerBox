@@ -384,11 +384,11 @@ class AppLocalizationsEs extends AppLocalizations {
   String get startMinimized => 'Iniciar minimizado en la bandeja';
 
   @override
-  String get hideDockIcon => 'Hide Dock icon';
+  String get hideDockIcon => 'Ocultar icono del Dock';
 
   @override
   String get hideDockIconTip =>
-      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
+      'También quita la app del selector ⌘Tab y oculta sus menús en la parte superior de la pantalla. Ábrela desde el icono de la barra de menús.';
 
   @override
   String get bgRunNeedsNotification =>

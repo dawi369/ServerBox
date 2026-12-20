@@ -385,11 +385,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get startMinimized => 'Запускать свёрнутым в системный трей';
 
   @override
-  String get hideDockIcon => 'Hide Dock icon';
+  String get hideDockIcon => 'Скрыть значок в Dock';
 
   @override
   String get hideDockIconTip =>
-      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
+      'Также убирает приложение из переключателя ⌘Tab и скрывает его меню в верхней части экрана. Открывайте его через значок в строке меню.';
 
   @override
   String get bgRunNeedsNotification =>

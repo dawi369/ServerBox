@@ -2441,5 +2441,7 @@
   "traceFailProxyDenial": "Відмова проксі",
   "traceFailUserDecision": "Скасовано",
   "traceFailConfig": "Помилка конф.",
-  "traceNodeLocal": "Локальний"
+  "traceNodeLocal": "Локальний",
+  "hideDockIcon": "Приховати значок у Dock",
+  "hideDockIconTip": "Також прибирає застосунок із перемикача ⌘Tab і ховає його меню у верхній частині екрана. Відкривайте його через значок у рядку меню."
 }

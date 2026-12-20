@@ -382,11 +382,11 @@ class AppLocalizationsTr extends AppLocalizations {
   String get startMinimized => 'Tepsiye küçültülmüş olarak başlat';
 
   @override
-  String get hideDockIcon => 'Hide Dock icon';
+  String get hideDockIcon => 'Dock simgesini gizle';
 
   @override
   String get hideDockIconTip =>
-      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
+      'Uygulamayı ⌘Tab değiştiricisinden de kaldırır ve ekranın üstündeki menülerini gizler. Menü çubuğu simgesinden açabilirsiniz.';
 
   @override
   String get bgRunNeedsNotification =>

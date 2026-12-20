@@ -361,11 +361,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get startMinimized => '启动时最小化到托盘';
 
   @override
-  String get hideDockIcon => 'Hide Dock icon';
+  String get hideDockIcon => '隐藏 Dock 图标';
 
   @override
-  String get hideDockIconTip =>
-      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
+  String get hideDockIconTip => '同时会从 ⌘Tab 切换器中移除应用并隐藏屏幕顶部的菜单栏。请通过菜单栏图标打开。';
 
   @override
   String get bgRunNeedsNotification => '后台运行需要显示常驻通知，但 App 尚未获得通知权限。点击授权。';
@@ -8569,6 +8568,12 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get startMinimized => '啟動時最小化到系統匣';
+
+  @override
+  String get hideDockIcon => '隱藏 Dock 圖示';
+
+  @override
+  String get hideDockIconTip => '同時會從 ⌘Tab 切換器中移除應用程式並隱藏螢幕頂端的選單列。請透過選單列圖示開啟。';
 
   @override
   String get bgRunNeedsNotification => '背景執行需要顯示常駐通知，但 App 尚未取得通知權限。點一下即可授權。';

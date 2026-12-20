@@ -2441,5 +2441,7 @@
   "traceFailProxyDenial": "Proxy abgelehnt",
   "traceFailUserDecision": "Abgebrochen",
   "traceFailConfig": "Konfigurationsfehler",
-  "traceNodeLocal": "Lokal"
+  "traceNodeLocal": "Lokal",
+  "hideDockIcon": "Dock-Symbol ausblenden",
+  "hideDockIconTip": "Entfernt die App außerdem aus dem ⌘Tab-Umschalter und blendet ihre Menüs am oberen Bildschirmrand aus. Öffnen Sie sie über das Menüleisten-Symbol."
 }

@@ -2441,5 +2441,7 @@
   "traceFailProxyDenial": "Proksi rədd edildi",
   "traceFailUserDecision": "Ləğv edildi",
   "traceFailConfig": "Konfiqurasiya xətası",
-  "traceNodeLocal": "Yerli"
+  "traceNodeLocal": "Yerli",
+  "hideDockIcon": "Dock ikonunu gizlət",
+  "hideDockIconTip": "Həmçinin tətbiqi ⌘Tab keçidindən çıxarır və ekranın yuxarısındakı menyularını gizlədir. Menyu paneli ikonundan açın."
 }

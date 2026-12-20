@@ -2441,5 +2441,7 @@
   "traceFailProxyDenial": "프록시 거부",
   "traceFailUserDecision": "취소됨",
   "traceFailConfig": "설정 오류",
-  "traceNodeLocal": "로컬"
+  "traceNodeLocal": "로컬",
+  "hideDockIcon": "Dock 아이콘 숨기기",
+  "hideDockIconTip": "⌘Tab 전환기에서도 앱이 제거되며 화면 상단의 메뉴도 숨겨집니다. 메뉴 막대 아이콘에서 열 수 있습니다."
 }

@@ -382,11 +382,11 @@ class AppLocalizationsId extends AppLocalizations {
   String get startMinimized => 'Mulai diminimalkan ke baki sistem';
 
   @override
-  String get hideDockIcon => 'Hide Dock icon';
+  String get hideDockIcon => 'Sembunyikan ikon Dock';
 
   @override
   String get hideDockIconTip =>
-      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
+      'Juga menghapus aplikasi dari pengalih ⌘Tab dan menyembunyikan menunya di bagian atas layar. Buka melalui ikon bilah menu.';
 
   @override
   String get bgRunNeedsNotification =>
