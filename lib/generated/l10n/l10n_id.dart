@@ -382,13 +382,6 @@ class AppLocalizationsId extends AppLocalizations {
   String get startMinimized => 'Mulai diminimalkan ke baki sistem';
 
   @override
-  String get hideDockIcon => 'Sembunyikan ikon Dock';
-
-  @override
-  String get hideDockIconTip =>
-      'Juga menghapus aplikasi dari pengalih ⌘Tab dan menyembunyikan menunya di bagian atas layar. Buka melalui ikon bilah menu.';
-
-  @override
   String get bgRunNeedsNotification =>
       'Berjalan di latar belakang butuh notifikasi permanen, dan aplikasi ini tidak punya izin notifikasi. Ketuk untuk memberikannya.';
 
@@ -8657,4 +8650,20 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get discoveryLocalNetworkDenied =>
       'Izinkan akses Jaringan Lokal di Pengaturan, lalu coba lagi.';
+
+  @override
+  String get dockIcon => 'Ikon Dock';
+
+  @override
+  String get dockIconShow => 'Tampilkan';
+
+  @override
+  String get dockIconHideWhenClosed => 'Sembunyikan saat ditutup';
+
+  @override
+  String get dockIconHide => 'Sembunyikan';
+
+  @override
+  String get dockIconTip =>
+      'Menyembunyikan ikon Dock juga menghapus aplikasi dari pengalih ⌘Tab dan menyembunyikan bilah menu atasnya. Buka melalui ikon bilah menu.';
 }

@@ -383,13 +383,6 @@ class AppLocalizationsNl extends AppLocalizations {
   String get startMinimized => 'Geminimaliseerd in het systeemvak starten';
 
   @override
-  String get hideDockIcon => 'Dock-icoon verbergen';
-
-  @override
-  String get hideDockIconTip =>
-      'Verwijdert de app ook uit de ⌘Tab-wisselaar en verbergt de menu\'s bovenaan het scherm. Open de app via het menubalkicoon.';
-
-  @override
   String get bgRunNeedsNotification =>
       'Op de achtergrond draaien vereist een permanente melding, en deze app heeft geen meldingsrechten. Tik om ze toe te staan.';
 
@@ -8740,4 +8733,20 @@ class AppLocalizationsNl extends AppLocalizations {
   @override
   String get discoveryLocalNetworkDenied =>
       'Sta toegang tot het lokale netwerk toe in Instellingen en probeer het opnieuw.';
+
+  @override
+  String get dockIcon => 'Dock-icoon';
+
+  @override
+  String get dockIconShow => 'Tonen';
+
+  @override
+  String get dockIconHideWhenClosed => 'Verbergen bij sluiten';
+
+  @override
+  String get dockIconHide => 'Verbergen';
+
+  @override
+  String get dockIconTip =>
+      'Het verbergen van het Dock-icoon verwijdert de app ook uit de ⌘Tab-wisselaar en verbergt de menubalk bovenaan. Open de app via het menubalkicoon.';
 }

@@ -382,13 +382,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get startMinimized => 'Tepsiye küçültülmüş olarak başlat';
 
   @override
-  String get hideDockIcon => 'Dock simgesini gizle';
-
-  @override
-  String get hideDockIconTip =>
-      'Uygulamayı ⌘Tab değiştiricisinden de kaldırır ve ekranın üstündeki menülerini gizler. Menü çubuğu simgesinden açabilirsiniz.';
-
-  @override
   String get bgRunNeedsNotification =>
       'Arka planda çalışmak kalıcı bir bildirim gerektirir ve bu uygulamanın bildirim izni yok. İzin vermek için dokunun.';
 
@@ -8656,4 +8649,20 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get discoveryLocalNetworkDenied =>
       'Ayarlar\'da Yerel Ağ erişimine izin verin ve tekrar deneyin.';
+
+  @override
+  String get dockIcon => 'Dock simgesi';
+
+  @override
+  String get dockIconShow => 'Göster';
+
+  @override
+  String get dockIconHideWhenClosed => 'Kapatınca gizle';
+
+  @override
+  String get dockIconHide => 'Gizle';
+
+  @override
+  String get dockIconTip =>
+      'Dock simgesini gizlemek uygulamayı ⌘Tab değiştiricisinden de kaldırır ve üst menü çubuğunu gizler. Menü çubuğu simgesinden açabilirsiniz.';
 }

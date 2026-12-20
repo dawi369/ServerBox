@@ -382,13 +382,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get startMinimized => 'Start minimized to tray';
 
   @override
-  String get hideDockIcon => 'Hide Dock icon';
-
-  @override
-  String get hideDockIconTip =>
-      'Also removes the app from the ⌘Tab switcher and hides its menus at the top of the screen. Open it from the menu bar icon.';
-
-  @override
   String get bgRunNeedsNotification =>
       'Running in the background needs an ongoing notification, and this app has no notification permission. Tap to allow notifications.';
 
@@ -8660,4 +8653,20 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get discoveryLocalNetworkDenied =>
       'Allow Local Network access in Settings, then try again.';
+
+  @override
+  String get dockIcon => 'Dock icon';
+
+  @override
+  String get dockIconShow => 'Show';
+
+  @override
+  String get dockIconHideWhenClosed => 'Hide when closed';
+
+  @override
+  String get dockIconHide => 'Hide';
+
+  @override
+  String get dockIconTip =>
+      'Hiding the Dock icon also removes the app from the ⌘Tab switcher and hides its top menu bar. Open it from the menu bar icon.';
 }

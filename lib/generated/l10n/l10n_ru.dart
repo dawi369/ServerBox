@@ -385,13 +385,6 @@ class AppLocalizationsRu extends AppLocalizations {
   String get startMinimized => 'Запускать свёрнутым в системный трей';
 
   @override
-  String get hideDockIcon => 'Скрыть значок в Dock';
-
-  @override
-  String get hideDockIconTip =>
-      'Также убирает приложение из переключателя ⌘Tab и скрывает его меню в верхней части экрана. Открывайте его через значок в строке меню.';
-
-  @override
   String get bgRunNeedsNotification =>
       'Для работы в фоне нужно постоянное уведомление, а у приложения нет разрешения на уведомления. Нажмите, чтобы разрешить.';
 
@@ -8726,4 +8719,20 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get discoveryLocalNetworkDenied =>
       'Разрешите доступ к локальной сети в настройках и повторите попытку.';
+
+  @override
+  String get dockIcon => 'Значок в Dock';
+
+  @override
+  String get dockIconShow => 'Показывать';
+
+  @override
+  String get dockIconHideWhenClosed => 'Скрывать при закрытии';
+
+  @override
+  String get dockIconHide => 'Скрывать';
+
+  @override
+  String get dockIconTip =>
+      'Скрытие значка в Dock также убирает приложение из переключателя ⌘Tab и скрывает его верхнее меню. Открывайте его через значок в строке меню.';
 }

@@ -383,13 +383,6 @@ class AppLocalizationsIt extends AppLocalizations {
   String get startMinimized => 'Avvia ridotto a icona nell’area di notifica';
 
   @override
-  String get hideDockIcon => 'Nascondi icona nel Dock';
-
-  @override
-  String get hideDockIconTip =>
-      'Rimuove anche l\'app dal selettore ⌘Tab e nasconde i suoi menu nella parte superiore dello schermo. Aprila dall\'icona nella barra dei menu.';
-
-  @override
   String get bgRunNeedsNotification =>
       'Restare in esecuzione in background richiede una notifica permanente, e questa app non ha il permesso per le notifiche. Tocca per concederlo.';
 
@@ -8755,4 +8748,20 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get discoveryLocalNetworkDenied =>
       'Consenti l\'accesso alla rete locale nelle Impostazioni e riprova.';
+
+  @override
+  String get dockIcon => 'Icona nel Dock';
+
+  @override
+  String get dockIconShow => 'Mostra';
+
+  @override
+  String get dockIconHideWhenClosed => 'Nascondi alla chiusura';
+
+  @override
+  String get dockIconHide => 'Nascondi';
+
+  @override
+  String get dockIconTip =>
+      'Nascondere l\'icona nel Dock rimuove anche l\'app dal selettore ⌘Tab e nasconde la barra dei menu superiore. Aprila dall\'icona nella barra dei menu.';
 }

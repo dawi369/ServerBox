@@ -95,9 +95,11 @@ class SettingStore extends SqliteStore with ThemeSettings {
   /// or focusing the main window.
   late final startMinimized = propertyDefault('startMinimized', false);
 
-  /// Whether the macOS app stays out of the Dock and the app switcher, leaving
-  /// the menu bar icon as the way back to it.
-  late final hideDockIcon = propertyDefault('hideDockIcon', false);
+  /// When the macOS app stays in the Dock and app switcher.
+  late final dockIconMode = propertyDefault(
+    'dockIconMode',
+    DockIconMode.show.name,
+  );
 
   /// Which readings each row of the tray menu carries, by [TrayMetric.name].
   ///
@@ -649,7 +651,7 @@ class SettingStore extends SqliteStore with ThemeSettings {
     'windowState',
     'launchAtLogin',
     'startMinimized',
-    'hideDockIcon',
+    'dockIconMode',
     'agentShell',
     'terminalShell',
     'useBioAuth',

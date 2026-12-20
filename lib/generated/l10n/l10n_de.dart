@@ -384,13 +384,6 @@ class AppLocalizationsDe extends AppLocalizations {
   String get startMinimized => 'Minimiert im Tray starten';
 
   @override
-  String get hideDockIcon => 'Dock-Symbol ausblenden';
-
-  @override
-  String get hideDockIconTip =>
-      'Entfernt die App außerdem aus dem ⌘Tab-Umschalter und blendet ihre Menüs am oberen Bildschirmrand aus. Öffnen Sie sie über das Menüleisten-Symbol.';
-
-  @override
   String get bgRunNeedsNotification =>
       'Das Laufen im Hintergrund braucht eine dauerhafte Benachrichtigung, und diese App hat keine Benachrichtigungsberechtigung. Zum Erlauben antippen.';
 
@@ -8772,4 +8765,20 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get discoveryLocalNetworkDenied =>
       'Erlauben Sie den Zugriff auf das lokale Netzwerk in den Einstellungen und versuchen Sie es erneut.';
+
+  @override
+  String get dockIcon => 'Dock-Symbol';
+
+  @override
+  String get dockIconShow => 'Anzeigen';
+
+  @override
+  String get dockIconHideWhenClosed => 'Beim Schließen ausblenden';
+
+  @override
+  String get dockIconHide => 'Ausblenden';
+
+  @override
+  String get dockIconTip =>
+      'Beim Ausblenden des Dock-Symbols wird die App auch aus dem ⌘Tab-Umschalter entfernt und ihre Menüleiste oben ausgeblendet. Öffnen Sie sie über das Menüleisten-Symbol.';
 }

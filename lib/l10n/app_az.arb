@@ -2443,6 +2443,9 @@
   "traceFailConfig": "Konfiqurasiya xətası",
   "traceNodeLocal": "Yerli",
   "discoveryLocalNetworkDenied": "Ayarlarda Yerli Şəbəkə girişinə icazə verin və yenidən cəhd edin.",
-  "hideDockIcon": "Dock ikonunu gizlət",
-  "hideDockIconTip": "Həmçinin tətbiqi ⌘Tab keçidindən çıxarır və ekranın yuxarısındakı menyularını gizlədir. Menyu paneli ikonundan açın."
+  "dockIcon": "Dock ikonu",
+  "dockIconShow": "Göstər",
+  "dockIconHideWhenClosed": "Bağlandıqda gizlət",
+  "dockIconHide": "Gizlət",
+  "dockIconTip": "Dock ikonunu gizlətmək tətbiqi ⌘Tab keçidindən də çıxarır və ekranın yuxarısındakı menyu panelini gizlədir. Menyu paneli ikonundan açın."
 }

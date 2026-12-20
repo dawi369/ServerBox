@@ -386,13 +386,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get startMinimized => 'Démarrer réduit dans la zone de notification';
 
   @override
-  String get hideDockIcon => 'Masquer l\'icône du Dock';
-
-  @override
-  String get hideDockIconTip =>
-      'Retire également l\'app du sélecteur ⌘Tab et masque ses menus en haut de l\'écran. Ouvrez-la depuis l\'icône de la barre des menus.';
-
-  @override
   String get bgRunNeedsNotification =>
       'Fonctionner en arrière-plan demande une notification permanente, et cette app n\'a pas la permission de notification. Touchez pour l\'accorder.';
 
@@ -8797,4 +8790,20 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get discoveryLocalNetworkDenied =>
       'Autorisez l\'accès au réseau local dans les réglages, puis réessayez.';
+
+  @override
+  String get dockIcon => 'Icône du Dock';
+
+  @override
+  String get dockIconShow => 'Afficher';
+
+  @override
+  String get dockIconHideWhenClosed => 'Masquer fenêtre fermée';
+
+  @override
+  String get dockIconHide => 'Masquer';
+
+  @override
+  String get dockIconTip =>
+      'Masquer l\'icône du Dock retire également l\'app du sélecteur ⌘Tab et masque sa barre de menus supérieure. Ouvrez-la depuis l\'icône de la barre des menus.';
 }

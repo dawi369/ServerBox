@@ -2443,6 +2443,9 @@
   "traceFailConfig": "設定錯誤",
   "traceNodeLocal": "本機",
   "discoveryLocalNetworkDenied": "請在系統設定中允許存取區域網路後重試。",
-  "hideDockIcon": "隱藏 Dock 圖示",
-  "hideDockIconTip": "同時會從 ⌘Tab 切換器中移除應用程式並隱藏螢幕頂端的選單列。請透過選單列圖示開啟。"
+  "dockIcon": "Dock 圖示",
+  "dockIconShow": "顯示",
+  "dockIconHideWhenClosed": "關閉後隱藏",
+  "dockIconHide": "隱藏",
+  "dockIconTip": "隱藏 Dock 圖示會同時從 ⌘Tab 切換器中移除應用程式並隱藏螢幕頂端選單列。請透過選單列圖示開啟。"
 }

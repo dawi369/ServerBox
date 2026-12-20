@@ -383,13 +383,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get startMinimized => 'Iniciar minimizado na bandeja';
 
   @override
-  String get hideDockIcon => 'Ocultar ícone no Dock';
-
-  @override
-  String get hideDockIconTip =>
-      'Também remove o app do seletor ⌘Tab e oculta seus menus na parte superior da tela. Abra-o pelo ícone da barra de menus.';
-
-  @override
   String get bgRunNeedsNotification =>
       'Correr em segundo plano precisa de uma notificação permanente, e esta app não tem permissão de notificações. Toca para a conceder.';
 
@@ -8749,4 +8742,20 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get discoveryLocalNetworkDenied =>
       'Permita o acesso à rede local nos Ajustes e tente novamente.';
+
+  @override
+  String get dockIcon => 'Ícone no Dock';
+
+  @override
+  String get dockIconShow => 'Mostrar';
+
+  @override
+  String get dockIconHideWhenClosed => 'Ocultar ao fechar';
+
+  @override
+  String get dockIconHide => 'Ocultar';
+
+  @override
+  String get dockIconTip =>
+      'Ocultar o ícone no Dock também remove o app do seletor ⌘Tab e oculta sua barra de menus superior. Abra-o pelo ícone da barra de menus.';
 }

@@ -2443,6 +2443,9 @@
   "traceFailConfig": "Konfigurationsfehler",
   "traceNodeLocal": "Lokal",
   "discoveryLocalNetworkDenied": "Erlauben Sie den Zugriff auf das lokale Netzwerk in den Einstellungen und versuchen Sie es erneut.",
-  "hideDockIcon": "Dock-Symbol ausblenden",
-  "hideDockIconTip": "Entfernt die App außerdem aus dem ⌘Tab-Umschalter und blendet ihre Menüs am oberen Bildschirmrand aus. Öffnen Sie sie über das Menüleisten-Symbol."
+  "dockIcon": "Dock-Symbol",
+  "dockIconShow": "Anzeigen",
+  "dockIconHideWhenClosed": "Beim Schließen ausblenden",
+  "dockIconHide": "Ausblenden",
+  "dockIconTip": "Beim Ausblenden des Dock-Symbols wird die App auch aus dem ⌘Tab-Umschalter entfernt und ihre Menüleiste oben ausgeblendet. Öffnen Sie sie über das Menüleisten-Symbol."
 }

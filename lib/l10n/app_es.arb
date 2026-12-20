@@ -2443,6 +2443,9 @@
   "traceFailConfig": "Error de config.",
   "traceNodeLocal": "Local",
   "discoveryLocalNetworkDenied": "Permite el acceso a la red local en Ajustes e inténtalo de nuevo.",
-  "hideDockIcon": "Ocultar icono del Dock",
-  "hideDockIconTip": "También quita la app del selector ⌘Tab y oculta sus menús en la parte superior de la pantalla. Ábrela desde el icono de la barra de menús."
+  "dockIcon": "Icono del Dock",
+  "dockIconShow": "Mostrar",
+  "dockIconHideWhenClosed": "Ocultar al cerrar",
+  "dockIconHide": "Ocultar",
+  "dockIconTip": "Ocultar el icono del Dock también quita la app del selector ⌘Tab y oculta su barra de menús superior. Ábrela desde el icono de la barra de menús."
 }

@@ -2443,6 +2443,9 @@
   "traceFailConfig": "Errore di config.",
   "traceNodeLocal": "Locale",
   "discoveryLocalNetworkDenied": "Consenti l'accesso alla rete locale nelle Impostazioni e riprova.",
-  "hideDockIcon": "Nascondi icona nel Dock",
-  "hideDockIconTip": "Rimuove anche l'app dal selettore ⌘Tab e nasconde i suoi menu nella parte superiore dello schermo. Aprila dall'icona nella barra dei menu."
+  "dockIcon": "Icona nel Dock",
+  "dockIconShow": "Mostra",
+  "dockIconHideWhenClosed": "Nascondi alla chiusura",
+  "dockIconHide": "Nascondi",
+  "dockIconTip": "Nascondere l'icona nel Dock rimuove anche l'app dal selettore ⌘Tab e nasconde la barra dei menu superiore. Aprila dall'icona nella barra dei menu."
 }

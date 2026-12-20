@@ -381,13 +381,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get startMinimized => 'شروع به صورت کوچک‌شده در سینی سیستم';
 
   @override
-  String get hideDockIcon => 'پنهان کردن آیکون Dock';
-
-  @override
-  String get hideDockIconTip =>
-      'همچنین برنامه را از سوئیچر ⌘Tab حذف می‌کند و منوهای بالای صفحه را پنهان می‌سازد. آن را از آیکون نوار منو باز کنید.';
-
-  @override
   String get bgRunNeedsNotification =>
       'اجرا در پس‌زمینه نیازمند یک اعلان مداوم است و این برنامه مجوز اعلان ندارد. برای مجاز کردن اعلان‌ها ضربه بزنید.';
 
@@ -8712,4 +8705,20 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String get discoveryLocalNetworkDenied =>
       'دسترسی به شبکه محلی را در تنظیمات مجاز کنید و دوباره تلاش کنید.';
+
+  @override
+  String get dockIcon => 'آیکون Dock';
+
+  @override
+  String get dockIconShow => 'نمایش';
+
+  @override
+  String get dockIconHideWhenClosed => 'پنهان پس از بستن';
+
+  @override
+  String get dockIconHide => 'پنهان';
+
+  @override
+  String get dockIconTip =>
+      'پنهان کردن آیکون Dock برنامه را از سوئیچر ⌘Tab نیز حذف می‌کند و نوار منوی بالای صفحه را پنهان می‌سازد. آن را از آیکون نوار منو باز کنید.';
 }

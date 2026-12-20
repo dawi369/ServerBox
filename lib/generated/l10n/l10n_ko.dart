@@ -370,13 +370,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get startMinimized => '트레이로 최소화하여 시작';
 
   @override
-  String get hideDockIcon => 'Dock 아이콘 숨기기';
-
-  @override
-  String get hideDockIconTip =>
-      '⌘Tab 전환기에서도 앱이 제거되며 화면 상단의 메뉴도 숨겨집니다. 메뉴 막대 아이콘에서 열 수 있습니다.';
-
-  @override
   String get bgRunNeedsNotification =>
       '백그라운드 실행에는 상주 알림이 필요하지만, 이 앱에는 알림 권한이 없습니다. 눌러서 알림을 허용하세요.';
 
@@ -8343,4 +8336,20 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get discoveryLocalNetworkDenied => '설정에서 로컬 네트워크 접근을 허용한 후 다시 시도하세요.';
+
+  @override
+  String get dockIcon => 'Dock 아이콘';
+
+  @override
+  String get dockIconShow => '표시';
+
+  @override
+  String get dockIconHideWhenClosed => '닫을 때 숨김';
+
+  @override
+  String get dockIconHide => '숨김';
+
+  @override
+  String get dockIconTip =>
+      'Dock 아이콘을 숨기면 ⌘Tab 전환기에서도 제거되며 화면 상단 메뉴 막대도 숨겨집니다. 메뉴 막대 아이콘에서 열 수 있습니다.';
 }
