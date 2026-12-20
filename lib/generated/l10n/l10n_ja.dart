@@ -8339,4 +8339,8 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get traceNodeLocal => 'ローカル';
+
+  @override
+  String get discoveryLocalNetworkDenied =>
+      '設定でローカルネットワークへのアクセスを許可してから、もう一度お試しください。';
 }

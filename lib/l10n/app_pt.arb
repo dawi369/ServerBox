@@ -2442,6 +2442,7 @@
   "traceFailUserDecision": "Cancelado",
   "traceFailConfig": "Erro de config.",
   "traceNodeLocal": "Local",
+  "discoveryLocalNetworkDenied": "Permita o acesso à rede local nos Ajustes e tente novamente.",
   "hideDockIcon": "Ocultar ícone no Dock",
   "hideDockIconTip": "Também remove o app do seletor ⌘Tab e oculta seus menus na parte superior da tela. Abra-o pelo ícone da barra de menus."
 }

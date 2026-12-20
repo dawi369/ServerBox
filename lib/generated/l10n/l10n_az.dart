@@ -8653,4 +8653,8 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get traceNodeLocal => 'Yerli';
+
+  @override
+  String get discoveryLocalNetworkDenied =>
+      'Ayarlarda Yerli Şəbəkə girişinə icazə verin və yenidən cəhd edin.';
 }

@@ -8656,4 +8656,8 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get traceNodeLocal => 'Local';
+
+  @override
+  String get discoveryLocalNetworkDenied =>
+      'Allow Local Network access in Settings, then try again.';
 }
